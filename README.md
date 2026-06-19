@@ -1,4 +1,4 @@
-# Hi 👋, I'm Ravi Sankar
+# Hi 👋, I'm ATTADA RAVI SANKAR
 
 ### 🎓 M.Tech Data Science Student | 🤖 Machine Learning Enthusiast | 📊 Aspiring Data Scientist
 
